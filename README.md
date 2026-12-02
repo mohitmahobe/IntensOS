@@ -179,8 +179,18 @@ Key variables:
 
 5. **Run automated tests:**
    ```bash
-   npm test
+   npm test          # Vitest frontend unit tests + Supertest backend integration suite
+   npm run test:e2e  # Playwright end-to-end browser verification
    ```
+
+---
+
+## Automated Test Results Summary
+
+- **Typecheck & Production Build (`npm run typecheck && npm run build`):** Passed across `server` and `client`
+- **Backend Integration Suite (`npm run test:server`):** `14/14` tests passing (JWT auth, RBAC enforcement, Action Registry & Zod validation rejection, clarification, conversational context, Demos 1–5, DB state verification, CSV export, idempotency replay, append-only audit log protection)
+- **Frontend Unit Suite (`npm run test:client`):** `1/1` test passing (`LoginPage` rendering & Try Demo accounts)
+- **Playwright Browser E2E (`npm run test:e2e`):** `1/1` full end-to-end Chrome workflow passing across Try Demo login, Demos 1–5, and all primary navigation routes
 
 ---
 
@@ -221,6 +231,14 @@ See [docs/DEMO_WALKTHROUGH.md](docs/DEMO_WALKTHROUGH.md) for step-by-step verifi
 - Payment retries (`transaction.retry_simulated`) execute simulated recovery state transitions and do not integrate with live payment gateways (Stripe/Razorpay) by design for hackathon safety.
 - Web Speech API voice input in the Command Center relies on browser speech recognition support (Chrome/Edge/Safari).
 - When `GEMINI_API_KEY` is omitted, IntentOS uses its deterministic structured intent parser rather than an external LLM call.
+
+---
+
+## Contributors
+
+| Name | Role | Contact |
+| :--- | :--- | :--- |
+| **Mohit Mahobe** | Full-Stack Architecture, AI Workflow Engine, Security & UI | `mahobemohit@gmail.com` |
 
 ---
 
