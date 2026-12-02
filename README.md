@@ -242,4 +242,6 @@ See [docs/DEMO_WALKTHROUGH.md](docs/DEMO_WALKTHROUGH.md) for step-by-step verifi
 
 ---
 
-Made with love by Mohit.
+<p align="center">
+  Made with ❤️ by <strong>Mohit</strong> · Built for SpectoV National Hackathon 2026 (SNH 26)
+</p>
